@@ -186,6 +186,9 @@ def home(request):
     else:
         games = games.order_by("title")
 
+        print("LUDIX DEBUG - Total en DB:", Game.objects.count(), flush=True)
+        print("LUDIX DEBUG - Juegos para mostrar:", games.count(), flush=True)
+
     paginator = Paginator(games, 12)
     page_obj = paginator.get_page(request.GET.get("page"))
     games = page_obj.object_list
