@@ -7,6 +7,7 @@ from rest_framework.generics import ListAPIView
 from django_filters.rest_framework import DjangoFilterBackend
 from django.utils.translation import gettext_lazy as _
 from django.core.paginator import Paginator
+from django.db import connection
 
 from .models import (
     Juego,
@@ -188,6 +189,7 @@ def home(request):
 
         print("LUDIX DEBUG - Total en DB:", Game.objects.count(), flush=True)
         print("LUDIX DEBUG - Juegos para mostrar:", games.count(), flush=True)
+        print("LUDIX DEBUG - DB_HOST:", connection.settings_dict["HOST"], flush=True)
 
     paginator = Paginator(games, 12)
     page_obj = paginator.get_page(request.GET.get("page"))
