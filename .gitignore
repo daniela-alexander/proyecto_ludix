@@ -1,14 +1,25 @@
+# Variables de entorno y secretos
 .env
+
+# Entornos virtuales
 .venv/
+venv/
+
+# Python
 __pycache__/
 *.py[cod]
 *.pyc
 *.pyo
 *.pyd
+
+# Bases de datos locales
 *.sqlite3
-media/avatars
+
+# Archivos generados
+staticfiles/
 *.log
 .pytest_cache/
-__pycache__/
 .DS_Store
 
+# Archivos multimedia locales (Cloudinary)
+media/
