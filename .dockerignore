@@ -1,0 +1,27 @@
+# Secretos y configuración local
+.env
+.env.*
+
+# Git
+.git/
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Archivos locales y generados
+*.sqlite3
+*.log
+staticfiles/
+media/
+.pytest_cache/
+.DS_Store
+
+# Backups
+*.dump
+Ludix_backups/
